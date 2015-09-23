@@ -8,4 +8,4 @@ media is stored in a "media directory", located in the same path as the script
 
 current features: see [[Commands Section|Commands-Section]]
 
-for setup and configuration instructions see: setup/config instructions page
+for setup and configuration instructions see: setup/config instructions page [[setup instructions|setup-instructions]]
