@@ -100,7 +100,7 @@ any line until `END-QUIZ-SCORE` that is not a sub-command is shown to user.
 `-C`      
 `END-QUIZ-SCORE`      
 Note: put message to user, then -P, then -C.          
-**END**
+**END**          
 single line: `END`
 as mentioned at the top of this page this is mandatory.
 usage: always put at end of script. it tells tfun that script is over (this does NOT happen automatically)
