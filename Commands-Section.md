@@ -99,7 +99,7 @@ any line until `END-QUIZ-SCORE` that is not a sub-command is shown to user.
 `-P`      
 `-C`      
 `END-QUIZ-SCORE`      
-Note: put message to user, then -P, then -C.
+Note: put message to user, then -P, then -C.          
 **END**
 single line: `END`
 as mentioned at the top of this page this is mandatory.
