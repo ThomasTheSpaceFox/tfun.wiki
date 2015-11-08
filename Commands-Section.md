@@ -107,7 +107,7 @@ comment out a section
 `END-SKIP`     
 **TIMGCALL**     
 2 line command. second line specifies T-IMG terminal image in media directory     
-see      for  more help on the T-IMG format.     
+see   [[T IMG terminal image|T-IMG-terminal-image]]   for  more help on the T-IMG format.     
 `TIMGCALL`     
 `sampletimgfile.TIMG`     
 **END**          
