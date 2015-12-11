@@ -1,5 +1,5 @@
 #T-IMG     
-**Terminal Image**     
+**Terminal Image System**     
      
 COLOR CHARACTER CODES:       
 R=red      
@@ -36,6 +36,26 @@ E=red-orange
 e=orange-yellow    
 s=SUPER-white    
 _=blank        
+M=SUPER-red     
+m=SUPER-blue     
+I=SUPER-green     
+i=SUPER-orange     
+u=SUPER-Cyan     
+U=SUPER-purple     
+W=SUPER-yellow     
+w=SUB-red     
+H=SUB-blue     
+h=SUB-green     
+2=SUB-Cyan     
+3=SUB-purple     
+4=SUB-yellow     
+5=MEDHIGH-red     
+6=MEDHIGH-blue     
+7=MEDHIGH-green     
+8=MEDHIGH-Cyan     
+9=MEDHIGH-purple     
+S=MEDHIGH-yellow      
+n=light-purple     
                                           
 `sample T-IMG terminal image.`     
 `1`     
